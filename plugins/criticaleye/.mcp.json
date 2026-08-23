@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "criticaleye": {
+      "type": "http",
+      "url": "https://mcp.criticaleye.ai/mcp",
+      "auth": "oauth",
+      "oauth_resource": "https://mcp.criticaleye.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "criticaleye",
+  "interface": {
+    "displayName": "CriticalEye"
+  },
+  "plugins": [
+    {
+      "name": "criticaleye",
+      "source": {
+        "source": "local",
+        "path": "./plugins/criticaleye"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "criticaleye",
+  "version": "1.1.3",
+  "description": "Keep AI agent work aligned to an approved goal, a goal-derived plan, and current evidence.",
+  "author": {
+    "name": "ClosedLoop Technologies, LLC",
+    "url": "https://criticaleye.ai/"
+  },
+  "homepage": "https://criticaleye.ai/",
+  "repository": "https://github.com/closedloop-technologies/criticaleye-plugin",
+  "keywords": ["goals", "planning", "evidence", "agents", "product"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CriticalEye",
+    "shortDescription": "Keep AI agent work aligned to the goal.",
+    "longDescription": "Turn a rough idea into an approved goal, a goal-derived plan, and living evidence that shows whether the result worked. CriticalEye keeps agents aligned through milestones while preserving the final decision for a person.",
+    "developerName": "ClosedLoop Technologies, LLC",
+    "category": "Productivity",
+    "capabilities": [
+      "Goal interviewing",
+      "Goal-derived planning",
+      "Milestone evidence",
+      "Agent alignment"
+    ],
+    "defaultPrompt": [
+      "Turn this rough idea into a goal I can approve.",
+      "Create a goal-derived plan with evidence-backed milestones.",
+      "Check whether this milestone worked and show me the evidence."
+    ],
+    "brandColor": "#151A1D"
+  }
+}

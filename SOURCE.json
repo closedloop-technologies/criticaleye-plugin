@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "canonical_source": {
+    "repository": "closedloop-technologies/criticaleye",
+    "commit": "8e7b4b458aa6b9ef160d94c066d32eab8a7994b8",
+    "rollback_ref": "fee3424271fd164afe98059c05b866a63f359aee",
+    "source_committed_at": "2026-08-23T20:51:46.000Z",
+    "source_paths": [
+      ".agents/plugins/marketplace.json",
+      "distribution/criticaleye-plugin/LICENSE",
+      "distribution/criticaleye-plugin/README.md",
+      "plugins/criticaleye"
+    ]
+  },
+  "public_release": {
+    "repository": "closedloop-technologies/criticaleye-plugin",
+    "plugin": "criticaleye",
+    "version": "1.1.3",
+    "tag": "v1.1.3"
+  },
+  "manifest_scope": "All release payload files except SOURCE.json itself.",
+  "payload_sha256": "d2aaba1151b598f3b084742b0a58506e369477ecfae0177ad8281d2fafcf4b4f",
+  "files": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "bytes": 374,
+      "sha256": "bd88caf660173f330521a5229530835eb32d79e6a90cc636a22c26320400d204"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 989,
+      "sha256": "5cd03900d2824bf04252c1a2bdc9548377e640e9ca293bed80c47824d0896cf1"
+    },
+    {
+      "path": "plugins/criticaleye/.codex-plugin/plugin.json",
+      "bytes": 1358,
+      "sha256": "d0ef027c3acdbd876555654ed6bab90eb36f55a24f70ffe4b7185099e8b07966"
+    },
+    {
+      "path": "plugins/criticaleye/.mcp.json",
+      "bytes": 202,
+      "sha256": "33efd3980daa66a4de487cf68ebfbf55ef633f0af2c4a8bc56e589216ef642c7"
+    },
+    {
+      "path": "plugins/criticaleye/MCP.md",
+      "bytes": 13058,
+      "sha256": "50399d46779ffbb921174d1b175995720a56f95cb0967eb3891be720d5bb2dd3"
+    },
+    {
+      "path": "plugins/criticaleye/README.md",
+      "bytes": 5031,
+      "sha256": "9c25139986ba9347d92c2997b0ee0d8643a045063eed00804f2022408c5f4791"
+    },
+    {
+      "path": "plugins/criticaleye/RELEASE_NOTES.md",
+      "bytes": 1333,
+      "sha256": "dab507986c19c8d735aedcd0c30761ac6efd245cd070bb2e667cbf7a05fb9506"
+    },
+    {
+      "path": "plugins/criticaleye/skills/artifact-heavy-goal-setting/SKILL.md",
+      "bytes": 2642,
+      "sha256": "ff3e824c5f6b6f4b63cab43579718bd23f14711c5ecac814d086a44c74ea818f"
+    },
+    {
+      "path": "plugins/criticaleye/skills/criticaleye/SKILL.md",
+      "bytes": 9446,
+      "sha256": "6d4ed5961b0f850a6f87ad068625f5ed373012e00d141ed07a712a6153244260"
+    },
+    {
+      "path": "plugins/criticaleye/skills/criticaleye/references/evaluation-model.md",
+      "bytes": 3714,
+      "sha256": "d5471e0a4f7578f36d4135012f314b8aa6e07c8ce4402b16ececd24da5324e83"
+    },
+    {
+      "path": "plugins/criticaleye/skills/criticaleye/references/full-spec.md",
+      "bytes": 18960,
+      "sha256": "75177066d186c718798dd67ccd811b1231aa389fa4008c14c847456f0654c16d"
+    },
+    {
+      "path": "plugins/criticaleye/skills/goal-interviewing/SKILL.md",
+      "bytes": 4729,
+      "sha256": "507b12342f5e5a9d2f54811080ac36b800c7921fc670d4738614c3481c1c03c7"
+    },
+    {
+      "path": "plugins/criticaleye/skills/goal-setting/SKILL.md",
+      "bytes": 2074,
+      "sha256": "e4658896d7699061fb6984d02d8f985e668ee8b2ff7bb51e9c09855b46a89f9c"
+    },
+    {
+      "path": "plugins/criticaleye/skills/goal-to-plan/SKILL.md",
+      "bytes": 4250,
+      "sha256": "c7b859dcc1b3c5db7a95e5877a3955b621b19c3fc0990f7eca8360d43436e2a1"
+    },
+    {
+      "path": "plugins/criticaleye/skills/hypothesis-generation/SKILL.md",
+      "bytes": 1779,
+      "sha256": "e733db6b117b012d48f4054557fab8b9e18708dfb32ab4c5deb20cbd29b780c6"
+    },
+    {
+      "path": "plugins/criticaleye/skills/issue-taxonomy/SKILL.md",
+      "bytes": 4840,
+      "sha256": "c709e0d2769c44d0dfc47a772225682c3e78c158814d252f5994b3022330a6db"
+    },
+    {
+      "path": "plugins/criticaleye/skills/issue-tracker/SKILL.md",
+      "bytes": 2367,
+      "sha256": "77fe008270843d6a1d1d4f964abf82e0c40eb6d19349b2abcc15128f1f39b146"
+    },
+    {
+      "path": "plugins/criticaleye/skills/issue-tracker/references/SPECIFICATION.md",
+      "bytes": 13562,
+      "sha256": "5d38c81eef502df6db68c2b83594017f2c86eb5a62af8887fda683ba91e76fe4"
+    },
+    {
+      "path": "plugins/criticaleye/skills/milestone-optimization/SKILL.md",
+      "bytes": 3138,
+      "sha256": "6c826d404de357d79efa27f62da1e088fe2b790aa001ed7a75d1d6e4c8476b9e"
+    },
+    {
+      "path": "plugins/criticaleye/skills/plan-evaluation/SKILL.md",
+      "bytes": 8000,
+      "sha256": "2bf80bec03c87abbf202a43ee2ae408af86e6ad907b403a7c06435679ad22237"
+    },
+    {
+      "path": "plugins/criticaleye/skills/ticket-generation/SKILL.md",
+      "bytes": 3447,
+      "sha256": "de00a73913909d8d80255e91eb3b7600f6de1c3b51ad8b255a8b336e19ba8e99"
+    }
+  ]
+}
